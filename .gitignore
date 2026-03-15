@@ -230,3 +230,4 @@ data/*/**
 # Keep placeholder files so GitHub shows the folders
 !data/.gitkeep
 !data/*/.gitkeep
+!data/*/*/.gitkeep

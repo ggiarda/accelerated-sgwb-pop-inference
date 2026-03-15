@@ -1,0 +1,22 @@
+name: sgwb-pop-inference
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - numpy>=1.24
+  - scipy>=1.10
+  - matplotlib>=3.7
+  - tqdm>=4.65
+  - h5py>=3.8
+  - pip>=23.0
+  - pip:
+    - torch>=2.0
+    - bilby>=2.2
+    - dynesty>=2.1
+    - pycbc>=2.3
+    - gwpopulation>=0.9
+    - popstock>=0.2
+    - pygwb>=0.4
+    - pytest>=7.4
+    - pytest-cov>=4.1
