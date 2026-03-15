@@ -79,6 +79,16 @@ python scripts/04_run_inference.py \
   --nlive 100 --dlogz 0.5
 ```
 
+#### Checking results
+
+To print a posterior summary table (median and 90% CI for each parameter vs. injected values):
+
+```bash
+python scripts/05_check_result.py <output-dir>/<label>_result.json
+```
+
+Add `--plot` to regenerate the corner plot.
+
 ## Results
 
 A corner plot is automatically generated at `<output-dir>/<label>_corner.png` upon completion. To reload a saved result and re-plot:
